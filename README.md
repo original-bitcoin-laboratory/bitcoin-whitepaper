@@ -198,7 +198,7 @@ was removed, and the page now states only what the judgment records.
 
 Three domains, three remits: **the code**, **the footprint**, **the document**.
 
-MIT © 2026 [parthod0x](https://github.com/parthod0x) (new project material; historical artifacts retain their original notices and licences) · no warranty
+MIT © 2026–2027 [parthod0x](https://github.com/parthod0x) (new project material; historical artifacts retain their original notices and licences) · no warranty
 
 ---
 
